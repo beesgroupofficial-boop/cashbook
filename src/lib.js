@@ -1,6 +1,7 @@
 // 会社(組織)ごとの設定。bees は従来どおり(データはルート直下)、他社は orgs/{id}/ 配下に分けて保存する
 export const ORGS = {
-  bees: { name: "Bee's", stores: ["本部", "BERO BERO BAR", "BAR MASH", "Lounge Bee"] },
+  // 2026年12月から Lounge Bee は TAO に移動。Bee's の過去の記録（店舗=Lounge Bee）はそのまま残る
+  bees: { name: "Bee's", stores: ["本部", "BERO BERO BAR", "BAR MASH"] },
   tao: { name: "TAO", stores: ["本部", "Lounge Bee"] },
   bamboo: {
     name: "Bamboo (BAR CODE)", stores: ["本部", "BAR CODE"],
