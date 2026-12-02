@@ -1,6 +1,7 @@
 // 会社(組織)ごとの設定。bees は従来どおり(データはルート直下)、他社は orgs/{id}/ 配下に分けて保存する
 export const ORGS = {
   bees: { name: "Bee's", stores: ["本部", "BERO BERO BAR", "BAR MASH", "Lounge Bee"] },
+  tao: { name: "TAO", stores: ["本部", "Lounge Bee"] },
   bamboo: {
     name: "Bamboo (BAR CODE)", stores: ["本部", "BAR CODE"],
     // 従来のスプレッドシートの仕分けに合わせる（先頭が入力フォームの初期値）
