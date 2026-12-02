@@ -81,7 +81,7 @@ export default function Ledger({ data, toast }) {
             setF((s) => ({ ...s, cat: c.k, dir: c.dir, store: c.k === "小口" || c.k === "銀行入金" ? "本部" : s.store }));
           }}>{catOptions.map((c) => <option key={c.k}>{c.k}</option>)}</select></label>
           <label className="f">店舗<select value={f.store} onChange={(e) => set("store", e.target.value)}>
-            {STORES.map((s) => <option key={s}>{s}</option>)}</select></label>
+            {(STORES.includes(f.store) ? STORES : [...STORES, f.store]).map((s) => <option key={s}>{s}</option>)}</select></label>
         </div>
         <div className="row" style={{ marginTop: 10 }}>
           <div className="f" style={{ flex: "0 0 150px" }}><span>入金 / 出金</span>
